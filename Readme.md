@@ -1,0 +1,1 @@
+pip install PyPDF2 flask reportlab deep_translator
